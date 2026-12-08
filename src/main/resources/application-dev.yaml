@@ -1,6 +1,11 @@
 
 tests:
   nbEtudiants: 100
+  tauxHomme: 0.45
+  tauxSN: 0.97
+
+
+
 
 scalirite:
   responsable:
