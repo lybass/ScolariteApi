@@ -21,8 +21,9 @@ public class EtudiantContoller {
             description = "Retourne la liste de tous les etudiants de l'ecole"
     )
     @GetMapping
-    public List<Etudiant> getAll(){
-        return etudiantService.getAllEtudiants();
+    public List<Etudiant> getAll(
+            @RequestParam(required = false) String search){
+        return etudiantService.search(search);
     }
 
     @GetMapping("/{id}")

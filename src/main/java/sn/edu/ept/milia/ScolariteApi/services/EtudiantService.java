@@ -18,6 +18,13 @@ public class EtudiantService {
         return etudiantRepository.findAll();
     }
 
+    public List<Etudiant> search(String txt){
+        if(txt== null || txt.isBlank()){
+            return getAllEtudiants();
+        }
+        return etudiantRepository.search(txt);
+    }
+
     public Optional<Etudiant> findById(Integer id){
         return etudiantRepository.findById(id);
     }
